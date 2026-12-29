@@ -9,5 +9,6 @@ Genere: Videogame Soundtrack
 1. Sciascillo Theme
 2. Bass Theme
 3. Ciel Theme
+4. Enigmimmo Theme
 
 ▶ Gioca: https://sciascillo.github.io/akiba-brawlers-alpha/
