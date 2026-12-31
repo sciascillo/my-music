@@ -44,3 +44,4 @@ scaricate e condivise liberamente, citando l'autore è gradito.
 🎧 Player: [Github Repo Music Player](https://sciascillo.github.io/github-repo-music-player/) ·
 🏠 Tutti i progetti: [sciascillo.github.io](https://sciascillo.github.io/) ·
 👤 Profilo: [github.com/sciascillo](https://github.com/sciascillo)
+[![🥟 Buy me a Panzerotto](https://img.shields.io/badge/%F0%9F%A5%9F_Buy_me_a_Panzerotto-b45309?style=for-the-badge)](https://buymeacoffee.com/sciascillo)
