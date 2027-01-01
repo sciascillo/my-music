@@ -20,4 +20,6 @@ Colonna sonora di **Akiba Brawlers Classic**, il picchiaduro 2D di sciascillo gi
 
 7. Zechs Theme
 
+8. Momo Gunplagirl Theme
+
 ▶ Ascolta: https://sciascillo.github.io/github-repo-music-player/
